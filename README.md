@@ -13,7 +13,7 @@ To connect computers in multiple networks using Distance Vector Routing Protocol
 
 
 # NETWORK DIAGRAM:
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/31991e88-698b-4523-b877-58e5815a32f7" />
+<img width="1600" height="1434" alt="image" src="https://github.com/user-attachments/assets/4b39453e-c6d7-421e-82fd-7aba80615de3" />
 
 
 # PROCEDURE:
@@ -109,7 +109,7 @@ To connect computers in multiple networks using Open Shortest Path First Routing
 
 # NETWORK DIAGRAM
 
-<img width="1600" height="1026" alt="WhatsApp Image 2026-12-09 at 11 05 25 AM" src="https://github.com/user-attachments/assets/5e13b6be-5cfc-4009-af96-b457594cab7d" />
+<img width="1600" height="1310" alt="image" src="https://github.com/user-attachments/assets/3d5d48b2-1295-4702-845d-edfa4619d37a" />
 
 # PROCEDURE
 STEP 1: Open a Packet Tracer Software.
